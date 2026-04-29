@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand: #00FF80;
+  --color-bg-main: #050505;
+  --color-bg-sidebar: #080808;
+  --color-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-black text-white cursor-default selection:bg-brand selection:text-black;
+  }
+}
+
+.accent-glow {
+  text-shadow: 0 0 20px rgba(0, 255, 128, 0.6);
+}
+
+.script-canvas {
+  background: radial-gradient(circle at top left, #1a1a1a 0%, #050505 100%);
+}
+
+.display-title {
+  @apply text-[6.5rem] md:text-[8rem] leading-[0.8] font-[900] tracking-[-0.07em] uppercase;
+}
+
+/* Custom scrolling */
+::-webkit-scrollbar {
+  width: 3px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-black;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brand/30;
+}
